@@ -6,4 +6,9 @@ const posts = [
 ]
 
 // Crea un nuovo array coi nomi di tutti gli autori
+
+const names = posts.map(post => post.author);
+console.log(names);
+
+
 // Risultato: ['Marco', 'Luca', 'Fabrizio', 'Enrico']
